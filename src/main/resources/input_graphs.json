@@ -1,0 +1,20 @@
+{
+  "graphs": [
+    {
+      "id": 1,
+      "nodes": ["A", "B", "C", "D"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 1},
+        {"from": "A", "to": "C", "weight": 3},
+        {"from": "B", "to": "C", "weight": 2},
+        {"from": "B", "to": "D", "weight": 4},
+        {"from": "C", "to": "D", "weight": 5}
+      ]
+    }
+  ],
+  "params": {
+    "graph_id": 1,
+    "check_total_cost": 7,
+    "print_steps": true
+  }
+}

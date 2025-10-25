@@ -1,0 +1,30 @@
+{"results": [{
+    "prim": {
+        "mst_edges": [
+            {
+                "weight": 1,
+                "from": "A",
+                "to": "B"
+            },
+            {
+                "weight": 2,
+                "from": "B",
+                "to": "C"
+            },
+            {
+                "weight": 4,
+                "from": "B",
+                "to": "D"
+            }
+        ],
+        "total_cost": 7,
+        "execution_time_ms": 15.2412,
+        "operations_count": 4
+    },
+    "input_stats": {
+        "vertices": 4,
+        "edges": 5
+    },
+    "check": "✅ total_cost matches expected value",
+    "graph_id": 1
+}]}
